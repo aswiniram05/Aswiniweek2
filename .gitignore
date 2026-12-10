@@ -1,0 +1,31 @@
+# Dependencies & Environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Model Checkpoints, Media & Data (Infotact / GitHub size limits)
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+*.mp4
+*.avi
+*.webm
+data/
+datasets/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Build Outputs & Logs
+frontend/dist/
+frontend/build/
+*.log
+.DS_Store
+Thumbs.db
